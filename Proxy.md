@@ -5,6 +5,15 @@
 
 <hr />
 
+
+**Clash Verge** <img src="https://img.shields.io/github/stars/clash-verge-rev/clash-verge-rev?style=flat" />
+
+Supports Windows, Linux and macOS.
+
+[https://github.com/clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
+
+<hr />
+
 **v2rayN** <img src="https://img.shields.io/github/stars/2dust/v2rayN?style=flat&v=data:text/plain;base64,b3RwYXV0aDovL3RvdHAvR29vZ2xlOjkwODMlMjU0MGdtYWlsLmNvbT9zZWNyZXQ9eWF2NGIyaWVzNHNiend1MmFmbnpoZjJsZW5kZnhnaGMmaXNzdWVyPUdvb2dsZQ0Kb3RwYXV0aDovL3RvdHAvR29vZ2xlOjgzNDc2JTI1NDBnbWFpbC5jb20/c2VjcmV0PVRKWUs3RjdZNllDVjc1UkoyS0NWVFFaT1VPWDVCTFVKJmlzc3Vlcj1Hb29nbGU=" />
 
 A GUI client for Windows, Linux and macOS.
@@ -13,13 +22,7 @@ A GUI client for Windows, Linux and macOS.
 
 <hr />
 
-**Clash Verge** <img src="https://img.shields.io/github/stars/clash-verge-rev/clash-verge-rev?style=flat" />
 
-Supports Windows (x64/x86), Linux (x64/arm64) and macOS 10.15+ (intel/apple).
-
-[https://github.com/clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
-
-<hr />
 
 **FlClash** <img src="https://img.shields.io/github/stars/chen08209/FlClash?style=flat" />
 

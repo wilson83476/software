@@ -42,7 +42,7 @@ Android.
 
 **Sing Box** <img src="https://img.shields.io/github/stars/SagerNet/sing-box?style=flat" />
 
-[https://github.com/SagerNet/sing-box](https://github.com/clash-verge-rev/clash-verge-rev)
+[https://github.com/SagerNet/sing-box](https://github.com/SagerNet/sing-box)
 
 <hr />
 

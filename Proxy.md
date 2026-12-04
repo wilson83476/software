@@ -6,7 +6,7 @@
 <hr />
 
 
-**Clash Verge** <img src="https://img.shields.io/github/stars/clash-verge-rev/clash-verge-rev?style=flat" />
+**Clash Verge Rev** <img src="https://img.shields.io/github/stars/clash-verge-rev/clash-verge-rev?style=flat" />
 
 Supports Windows, Linux and macOS.
 

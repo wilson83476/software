@@ -26,7 +26,7 @@ A GUI client for Windows, Linux and macOS.
 
 **FlClash** <img src="https://img.shields.io/github/stars/chen08209/FlClash?style=flat" />
 
-A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
+ Android, Windows, macOS and Linux.
 
 [https://github.com/chen08209/FlClash](https://github.com/chen08209/FlClash)
 

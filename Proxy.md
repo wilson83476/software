@@ -34,7 +34,7 @@ A GUI client for Windows, Linux and macOS.
 
 **v2rayNG** <img src="https://img.shields.io/github/stars/2dust/v2rayNG?style=flat" />
 
-A V2Ray client for Android
+Android.
 
 [https://github.com/2dust/v2rayNG](https://github.com/2dust/v2rayNG)
 
